@@ -145,6 +145,7 @@
 - [**VibeVoice**](https://github.com/microsoft/VibeVoice) — Microsoft's open-source frontier voice AI. Unified ASR (speech-to-text) and TTS. The BitNet CPU engine (VibeASR.cpp) compresses the 7B ASR model to 1.58 GB and runs real-time inference on 3+ CPU threads — no GPU required.
 - [**RVC (Voice Conversion)**](https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI) — Real-time voice conversion, CPU compatible.
 - [**Pipecat**](https://github.com/pipecat-ai/pipecat) — Open-source framework for building voice agents: transports, turn-taking, and multimodal pipelines. Pair it with whisper.cpp, Piper, and a local LLM for an all-CPU voice bot.
+- [**speech.cpp**](https://github.com/nyosegawa/speech.cpp) — C++ speech runtime on ggml behind one `speech` CLI and C library: Qwen3-TTS and Irodori-TTS synthesis, Qwen3-ASR/Parakeet transcription, Silero VAD, diarization and denoising from GGUF files on the CPU, Metal or Vulkan, with no Python or CUDA. Serves OpenAI's audio API and Realtime transcription, streaming synthesized audio from its first 0.08 s frame. MIT.
 
 ### 🎵 Music & Audio
 
