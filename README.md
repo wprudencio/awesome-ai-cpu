@@ -155,6 +155,7 @@
 - [**FunMusic**](https://github.com/FunAudioLLM/FunMusic) — Fundamental toolkit for music generation, part of the FunAudioLLM ecosystem.
 - [**Amphion**](https://github.com/open-mmlab/Amphion) — Open-MMLab's toolkit for audio, music, and speech generation. TTS, SVC, music gen — with a CPU mode.
 - [**Demucs**](https://github.com/facebookresearch/demucs) — Separate music into vocals/instruments (CPU mode available). _Note: archived but still the reference implementation for music source separation._
+- [**Paradee**](https://github.com/sahilmahendrakar/paradee) — 8M-parameter text-to-speech model distilled from Kokoro-82M into one 8.5 MB int8 ONNX file, speaking English, Hindi, French and Spanish about 62x faster than real time on a single CPU thread, with word timestamps and a browser/WASM build. Apache-2.0.
 
 -----
 
