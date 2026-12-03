@@ -156,6 +156,7 @@
 - [**Amphion**](https://github.com/open-mmlab/Amphion) — Open-MMLab's toolkit for audio, music, and speech generation. TTS, SVC, music gen — with a CPU mode.
 - [**Demucs**](https://github.com/facebookresearch/demucs) — Separate music into vocals/instruments (CPU mode available). _Note: archived but still the reference implementation for music source separation._
 - [**Paradee**](https://github.com/sahilmahendrakar/paradee) — 8M-parameter text-to-speech model distilled from Kokoro-82M into one 8.5 MB int8 ONNX file, speaking English, Hindi, French and Spanish about 62x faster than real time on a single CPU thread, with word timestamps and a browser/WASM build. Apache-2.0.
+- [**Voice Isolator**](https://github.com/inworld-ai/voice-isolator) — 48 kHz full-band voice isolation from Inworld AI: a 64M-parameter offline model and a 58.2M causal streaming one (20 ms look-ahead, 63 ms algorithmic latency) built on a band-split dual-path STFT network, running in PyTorch on CPU with CUDA/MPS optional and writing the clean voice and the removed background as separate stems. Apache-2.0 code and weights.
 
 -----
 
