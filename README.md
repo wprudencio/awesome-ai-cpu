@@ -200,6 +200,7 @@
 - [**Whisper Tiny/Base**](https://huggingface.co/openai/whisper-tiny) — 39M/74M params for speech transcription.
 - [**Piper TTS voices**](https://huggingface.co/rhasspy/piper-voices) — Tiny 5-20MB models for fast local TTS.
 - [**Kokoro-82M**](https://huggingface.co/hexgrad/Kokoro-82M) — 82M-param TTS with quality that punches far above its size. Serve it with Kokoro-FastAPI above.
+- [**tiny-ava**](https://github.com/mallahyari/tiny-ava) — 8.2M-parameter bilingual Persian/English TTS model trained from scratch and shipped as a 34.4 MB ONNX file with three voices; runs 34-81x faster than real time on one to four CPU threads, fully offline in the browser, on Android via ONNX Runtime, or in PyTorch. Apache-2.0 code, CC BY 4.0 weights.
 
 ### 👁️ Vision Models
 
