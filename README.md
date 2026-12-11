@@ -1,8 +1,8 @@
 <div align="center">
   <a href="https://github.com/wprudencio/awesome-ai-cpu">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg">
-      <img src="assets/logo-light.svg" width="160" alt="Awesome AI CPU — brain on a chip" title="Awesome AI CPU"/>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/logo-alt-dark.svg">
+      <img src="assets/logo-alt-light.svg" width="160" alt="Awesome AI CPU — neural circuit chip with an awesome star core" title="Awesome AI CPU"/>
     </picture>
   </a>
 </div>
