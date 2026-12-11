@@ -88,7 +88,6 @@ Not sure where to start? The shortest path by goal:
 - [**Magnitude**](https://github.com/magnitudedev/magnitude) — Open-source inference engine that compiles and tunes kernels on your device for up to 2x faster inference than llama.cpp. Works on Apple Silicon, NVIDIA, AMD, or CPU only — Apache 2.0, connects to Pi, OpenCode, Hermes, Codex and more via an OpenAI-compatible API.
 - [**Sonar**](https://github.com/dphnAI/sonar) — Large-scale LLM inference engine based on vLLM with CPU, ROCm, Metal, and CUDA support. Continuous batching, paged KV-cache, speculative decoding, multi-node parallelism, and multimodal model serving. OpenAI-compatible API.
 - [**exo**](https://github.com/exo-explore/exo) — Connect multiple devices (Macs, Linux machines, phones) into a single AI cluster. Automatically discovers devices, splits models across them, and runs frontier LLMs on CPU (Linux) or Apple Silicon MLX (macOS). OpenAI-compatible API.
-- [**Krasis**](https://github.com/brontoguana/krasis) — Hybrid LLM runtime focusing on efficient execution of larger models on consumer hardware (CPU + limited VRAM).
 - [**eLLM**](https://github.com/lucienhuangfu/eLLM) — Rust-based inference engine that claims to run LLMs faster on CPU than on GPU through aggressive optimization.
 - [**cpubrrr**](https://github.com/arizqi/cpubrrr) — Frontier-class LLM inference on a laptop CPU. From-scratch NEON/SME SIMD kernels in Rust achieve ~110 tok/s on a 20B MoE model (gpt-oss:20b) on Apple M4 Max — 7.5× faster than llama.cpp, no GPU required.
 - [**deepseek.cpp**](https://github.com/andrewkchan/deepseek.cpp) — Lean, dedicated CPU-only inference engine for the DeepSeek family (V2, V2.5, V3, R1) in C++. Tiny codebase (~2k LOC), supports Q2_K/Q3_K/F8E5M2 quantizations, and rivals llama.cpp decode speed on CPU.
@@ -98,8 +97,6 @@ Not sure where to start? The shortest path by goal:
 - [**Janas**](https://github.com/prabanta-dev/janas) — Dependency-free C engine for MoE LLMs that streams expert weights from an NVMe SSD and caches the hottest ones in RAM, so Qwen3-Next-80B (48 GB) runs on a 32 GB laptop CPU at ~26 tok/s with 20 threads. Multithreaded CPU write path with optional Vulkan GPU and Intel NPU offload (GPL-3.0).
 - [**kimi-k3-in-c**](https://github.com/FareedKhan-dev/kimi-k3-in-c) — Pure C99 inference engine for Kimi K3 (2.78T params) running on a single CPU in 8.24 GB RAM. Zero dependencies, no BLAS, no GPU — portable C99 with AVX2/SIMD optimization.
 - [**reame**](https://github.com/swellweb/reame) — CPU-first LLM inference server built for ternary models. Runs an 8B-param model in 2.2 GB RAM on a free Oracle ARM box, outperforming llama.cpp's own ternary fork. OpenAI-compatible API, two engines (nucleo for ternary + llama.cpp for everything else), MIT licensed.
-- [**bebelm**](https://github.com/maximecb/bebelm) — CPU-only, pure-Rust implementation of LiquidAI's LFM2.5-8B-A1B LLM. Zero GPU dependency, designed for fast local inference on consumer hardware.
-- [**gpt-oss.java**](https://github.com/amzn/gpt-oss.java) — Pure Java implementation of OpenAI's gpt-oss inference in ~1000 lines, with no PyTorch, C++, or native dependencies. CPU-optimized MoE inference (GQA, RoPE, SwiGLU, MXFP4 SIMD kernels) that runs on commodity hardware with only the Java runtime and model weights.
 - [**OlliteRT**](https://github.com/NightMean/OlliteRT) — Ollama for Android: turn your phone into an OpenAI-compatible LLM server. Runs models fully locally on mobile CPU/GPU via Google's LiteRT-LM runtime — private, offline, no cloud needed.
 - [**Project Zero**](https://github.com/shifulegend/project-zero) — Pure C, single-binary CPU inference engine for BitNet ternary and dense GGUF models. OpenAI-compatible server, RAG memory, and agentic tool-use loop with no GPU or Python required.
 - [**OxiBonsai**](https://github.com/cool-japan/oxibonsai) — Zero-FFI pure-Rust inference engine for PrismML's 1-bit and ternary Bonsai models (Qwen3 architecture up to 8B) with runtime-dispatched AVX2/AVX-512/NEON kernels; the 8B 1-bit model is a 1.15 GB GGUF. Apache-2.0.
@@ -122,10 +119,8 @@ Not sure where to start? The shortest path by goal:
 - [**AUTOMATIC1111 WebUI**](https://github.com/AUTOMATIC1111/stable-diffusion-webui) — The classic Stable Diffusion web UI with a huge extension ecosystem; generation runs on CPU when no GPU is available.
 - [**ComfyUI**](https://github.com/Comfy-Org/ComfyUI) — Node-based UI for image AI pipelines, supports CPU workflow.
 - [**FastSD CPU**](https://github.com/rupeshs/fastsdcpu) — Fast Stable Diffusion on CPU and AI PC. Supports SDXL, SD 1.5, LCM, and FLUX — optimized for CPU inference.
-- [**Fooocus**](https://github.com/lllyasviel/Fooocus) — Simplified Stable Diffusion, easier to use than ComfyUI.
 - [**InvokeAI**](https://github.com/invoke-ai/InvokeAI) — Professional creative engine for image and video generation, with solid CPU support.
 - [**Real-ESRGAN**](https://github.com/xinntao/Real-ESRGAN) — AI image upscaler, fast on CPU with great results.
-- [**GFPGAN**](https://github.com/TencentARC/GFPGAN) — Restores and improves old/blurry faces in photos, runs efficiently on CPU.
 - [**CodeFormer**](https://github.com/sczhou/CodeFormer) — Blind face restoration with a codebook lookup transformer — robust on heavily degraded photos, CPU-capable [NeurIPS 2022].
 - [**Upscayl**](https://github.com/upscayl/upscayl) — Cross-platform AI image upscaler with simple GUI. Works great on CPU.
 - [**Rembg**](https://github.com/danielgatis/rembg) — Background removal for images and video with U2Net-family models — CLI and Python API, CPU-friendly.
@@ -148,14 +143,13 @@ Not sure where to start? The shortest path by goal:
 - [**sherpa-onnx**](https://github.com/k2-fsa/sherpa-onnx) — Comprehensive speech processing toolkit powered by ONNX Runtime. Speech-to-text, TTS, speaker diarization, VAD, keyword spotting — all on CPU. Cross-platform (x86, ARM, RISC-V, Android, iOS, Raspberry Pi).
 - [**silero-vad**](https://github.com/snakers4/silero-vad) — The de-facto standard voice activity detection. Tiny, enterprise-grade, and blazing fast on CPU — the gatekeeper that keeps Whisper-style pipelines from hallucinating on silence.
 - [**Diarize**](https://github.com/notch-up/diarize) — Speaker diarization — "who spoke when?" CPU-only, no API keys, 8x faster than real-time.
-- [**Maivi**](https://github.com/MaximeRivest/maivi) — Cross-platform desktop app for real-time voice-to-text with hotkey support. Uses NVIDIA Parakeet TDT 0.6B for high accuracy (~6-9% WER) on CPU. Auto-copies transcription to clipboard.
 - [**Buzz**](https://github.com/chidiwilliams/buzz) — Offline desktop app that transcribes and translates audio with Whisper, fully on CPU.
 - [**Handy**](https://github.com/cjpais/Handy) — Free, open-source, fully offline speech-to-text app for dictation and transcription on local Whisper models.
 - [**Trit**](https://github.com/Hi9841/trit) — Self-contained Rust speech engine that runs Parakeet, Canary, Whisper, Moonshine, Qwen3-ASR and wav2vec 2.0 checkpoints for transcription plus Kokoro-82M or VITS voices for speech, with its own AVX-512/AVX2/NEON kernels instead of PyTorch or ONNX Runtime; CPU is the default device and the 178 MB Parakeet Redux model transcribes at roughly 170x realtime on a Ryzen 9. AGPL-3.0, commercial licence required.
 
 ### 🔊 Text-to-Speech & Voice
 
-- [**Piper TTS**](https://github.com/rhasspy/piper) — Fast, local text-to-speech with small voice models (5-20MB). _Note: archived but still the standard for tiny, fast TTS._
+- [**Piper TTS**](https://github.com/OHF-Voice/piper1-gpl) — Fast, local text-to-speech with small voice models (5-20MB), from the maintained Open Home Foundation fork of Piper (upstream repo archived). _Note: the original rhasspy/piper is archived but remains the standard this fork continues._
 - [**Pocket TTS**](https://github.com/kyutai-labs/pocket-tts) — Lightweight, CPU-first TTS from Kyutai Labs. 100M params, runs ~6x faster than real-time on a MacBook Air M4 using only 2 CPU cores. Voice cloning, multi-language, streaming audio with ~200ms latency, and handles infinitely long text. `pip install pocket-tts`.
 - [**MOSS-TTS-Nano**](https://github.com/OpenMOSS/MOSS-TTS-Nano) — Ultra-compact (0.1B params) multilingual TTS from OpenMOSS. Runs realtime on a 4-core CPU, supports Chinese + English + more, with ONNX CPU inference and voice cloning. Apache-2.0.
 - [**VoxCPM**](https://github.com/OpenBMB/VoxCPM) — Tokenizer-free TTS from OpenBMB that generates speech via diffusion autoregressive architecture. VoxCPM2 (2B params) supports 30 languages, voice design, controllable voice cloning, and 48kHz audio. Runs on CPU via `--device cpu`, with GGML and ONNX CPU builds available.
@@ -175,7 +169,6 @@ Not sure where to start? The shortest path by goal:
 ### 🎵 Music & Audio
 
 - [**MusicGen**](https://github.com/facebookresearch/audiocraft) — Generate music from text descriptions (CPU mode supported).
-- [**MusicGPT**](https://github.com/gabotechs/MusicGPT) — Generate music based on natural language prompts. Runs locally on CPU.
 - [**acestep.cpp**](https://github.com/ServeurpersoCom/acestep.cpp) — Local AI music generation server with browser UI, powered by GGML. Describe a song + optional lyrics and get stereo 48kHz audio. Runs on CPU via BLAS-accelerated GGML backend with a dedicated CPU build script.
 - [**FunMusic**](https://github.com/QwenAudio/FunMusic) — Fundamental toolkit for music generation, part of the FunAudioLLM ecosystem.
 - [**Amphion**](https://github.com/open-mmlab/Amphion) — Open-MMLab's toolkit for audio, music, and speech generation. TTS, SVC, music gen — with a CPU mode.
@@ -231,7 +224,6 @@ Not sure where to start? The shortest path by goal:
 
 - [**MobileNetV3**](https://pytorch.org/vision/stable/models/mobilenetv3.html) — 5.4M params, image classification.
 - [**EfficientNet-Lite**](https://github.com/tensorflow/tpu/tree/master/models/official/efficientnet) — Lightweight classification models optimized for CPU.
-- [**Namo-R1**](https://github.com/lucasjinreal/Namo-R1) — 500M parameter Vision-Language Model trained from scratch, surpassing Moondream2 and SmolVLM. Designed for CPU-first inference with real-time performance on consumer hardware.
 
 ### 🧠 Embedding Models (for RAG/Search)
 
@@ -252,7 +244,6 @@ Not sure where to start? The shortest path by goal:
 - [**LangGraph**](https://github.com/langchain-ai/langgraph) — Stateful, graph-based agent orchestration framework from LangChain.
 - [**nanobot**](https://github.com/HKUDS/nanobot) — Ultra-lightweight, self-hosted personal AI agent framework in Python with WebUI, tools, memory, MCP support, multi-agent workflows, and scheduled automations. Runs fully local on CPU via Ollama, LM Studio, OpenVINO Model Server, or any OpenAI-compatible endpoint — MIT licensed.
 - [**Local Deep Research**](https://github.com/LearningCircuit/local-deep-research) — AI-powered research assistant that performs deep, agentic research using local LLMs (Ollama, llama.cpp). Searches across web, academic papers, and your own documents, then synthesizes findings into cited reports. Runs fully on CPU with Docker Compose or pip install.
-- [**Tiny-MoA**](https://github.com/gyunggyung/Tiny-MoA) — Mixture of Agents on CPU: a 1.2B thinking model plans, a 600M reasoner solves, and a 90M tool caller acts — all running locally on 16GB RAM with no GPU. Includes tool calling, RAG, web search, and a rich TUI.
 - [**Page Assist**](https://github.com/n4ze3m/page-assist) — Open-source browser extension that adds a sidebar and web UI for your local AI models. Chat with any webpage, summarize content, and use AI inline while browsing. Works with Ollama, LM Studio, and any OpenAI-compatible endpoint — fully local, no GPU needed.
 
 -----
@@ -262,7 +253,6 @@ Not sure where to start? The shortest path by goal:
 - [**Cline**](https://github.com/cline/cline) — Autonomous coding agent as an SDK, IDE extension, or CLI assistant. Works with Ollama, LM Studio, and any OpenAI-compatible local backend.
 - [**Aider**](https://github.com/Aider-AI/aider) — Terminal-based AI pair programming with git integration. Works with local LLMs.
 - [**Continue.dev**](https://github.com/continuedev/continue) — Open-source VS Code / JetBrains copilot. Use local models (Qwen Coder, DeepSeek Coder) for autocomplete and chat.
-- [**Tabby**](https://github.com/TabbyML/tabby) — Self-hosted GitHub Copilot alternative. Code completion on CPU with StarCoder models. _Note: upstream repo archived in 2026 — still self-hostable, but no longer developed._
 - [**Qwen Code**](https://github.com/QwenLM/qwen-code) — Open-source AI coding agent from the Qwen team (Alibaba) that lives in your terminal. Supports local models via Ollama/vLLM for fully offline, CPU-friendly coding. Features auto-memory, auto-skills, sub-agents, agent teams, and MCP integration.
 - [**OpenCode**](https://github.com/anomalyco/opencode) — The most-starred open-source AI coding agent of 2026. Designed for fast local development workflows.
 - [**Crush**](https://github.com/charmbracelet/crush) — Terminal-based agentic coding assistant from Charm. Auto-discovers local models from Ollama, LM Studio, litellm, and any OpenAI-compatible backend — run it fully offline on CPU. LSP-enhanced, MCP-extensible, cross-platform.
@@ -289,9 +279,6 @@ Not sure where to start? The shortest path by goal:
 
 ## 🔄 Agentic Workflows & Platforms
 
-- [**Dify**](https://github.com/langgenius/dify) — Production-ready platform for building AI agents and workflows. Visual pipeline builder, built-in RAG, MCP support, multi-model.
-- [**Langflow**](https://github.com/langflow-ai/langflow) — Visual framework for building multi-agent and RAG applications.
-- [**n8n**](https://github.com/n8n-io/n8n) — Advanced workflow automation with native AI capabilities and MCP nodes.
 - [**Haystack**](https://github.com/deepset-ai/haystack) — Open-source AI orchestration framework for building production-ready LLM applications — search, QA, and RAG pipelines.
 - [**Open Multi-Agent**](https://github.com/open-multi-agent/open-multi-agent) — TypeScript-native multi-agent orchestration framework. Describe a goal and a coordinator automatically decomposes it into a task DAG that runs on any LLM, including local models via Ollama — no GPU required.
 
