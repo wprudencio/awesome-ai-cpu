@@ -129,6 +129,7 @@
 - [**silero-vad**](https://github.com/snakers4/silero-vad) — The de-facto standard voice activity detection. Tiny, enterprise-grade, and blazing fast on CPU — the gatekeeper that keeps Whisper-style pipelines from hallucinating on silence.
 - [**Diarize**](https://github.com/FoxNoseTech/diarize) — Speaker diarization — "who spoke when?" CPU-only, no API keys, 8x faster than real-time.
 - [**Maivi**](https://github.com/MaximeRivest/maivi) — Cross-platform desktop app for real-time voice-to-text with hotkey support. Uses NVIDIA Parakeet TDT 0.6B for high accuracy (~6-9% WER) on CPU. Auto-copies transcription to clipboard.
+- [**Trit**](https://github.com/Hi9841/trit) — Self-contained Rust speech engine that runs Parakeet, Canary, Whisper, Moonshine, Qwen3-ASR and wav2vec 2.0 checkpoints for transcription plus Kokoro-82M or VITS voices for speech, with its own AVX-512/AVX2/NEON kernels instead of PyTorch or ONNX Runtime; CPU is the default device and the 178 MB Parakeet Redux model transcribes at roughly 170x realtime on a Ryzen 9. AGPL-3.0, commercial licence required.
 
 ### 🔊 Text-to-Speech & Voice
 
