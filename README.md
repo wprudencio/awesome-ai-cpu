@@ -165,6 +165,7 @@ Not sure where to start? The shortest path by goal:
 - [**RVC (Voice Conversion)**](https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI) — Real-time voice conversion, CPU compatible.
 - [**Pipecat**](https://github.com/pipecat-ai/pipecat) — Open-source framework for building voice agents: transports, turn-taking, and multimodal pipelines. Pair it with whisper.cpp, Piper, and a local LLM for an all-CPU voice bot.
 - [**speech.cpp**](https://github.com/nyosegawa/speech.cpp) — C++ speech runtime on ggml behind one `speech` CLI and C library: Qwen3-TTS and Irodori-TTS synthesis, Qwen3-ASR/Parakeet transcription, Silero VAD, diarization and denoising from GGUF files on the CPU, Metal or Vulkan, with no Python or CUDA. Serves OpenAI's audio API and Realtime transcription, streaming synthesized audio from its first 0.08 s frame. MIT.
+- [**irodori-cpu**](https://github.com/nyosegawa/irodori-cpu) — CPU-only C++17 runtime for Aratako's Japanese Irodori-TTS v5 models: one binary, no Python or CUDA, voice cloning from a short reference clip or a voice description in words, GGUF voice files and compatibility with speech.cpp's worker JSON Lines protocol. On a 4 vCPU AMD EPYC it makes 2.7 s of speech per second in f32 (7.7 with int8, ~2 GiB peak), about 7x speech.cpp on the same CPU. Apache-2.0.
 
 ### 🎵 Music & Audio
 
