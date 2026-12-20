@@ -249,6 +249,7 @@ Not sure where to start? The shortest path by goal:
 - [**nanobot**](https://github.com/HKUDS/nanobot) — Ultra-lightweight, self-hosted personal AI agent framework in Python with WebUI, tools, memory, MCP support, multi-agent workflows, and scheduled automations. Runs fully local on CPU via Ollama, LM Studio, OpenVINO Model Server, or any OpenAI-compatible endpoint — MIT licensed.
 - [**Local Deep Research**](https://github.com/LearningCircuit/local-deep-research) — AI-powered research assistant that performs deep, agentic research using local LLMs (Ollama, llama.cpp). Searches across web, academic papers, and your own documents, then synthesizes findings into cited reports. Runs fully on CPU with Docker Compose or pip install.
 - [**Page Assist**](https://github.com/n4ze3m/page-assist) — Open-source browser extension that adds a sidebar and web UI for your local AI models. Chat with any webpage, summarize content, and use AI inline while browsing. Works with Ollama, LM Studio, and any OpenAI-compatible endpoint — fully local, no GPU needed.
+- [**ReMynd**](https://remyndai.com) — macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 -----
 
