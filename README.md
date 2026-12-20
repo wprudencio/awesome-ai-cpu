@@ -196,6 +196,7 @@ Not sure where to start? The shortest path by goal:
 - [**franken_ocr**](https://github.com/Dicklesworthstone/franken_ocr) — Pure-Rust, CPU-only OCR engine for Baidu Unlimited-OCR. Five-model zoo (document OCR, VLM, chart extraction, sheet music OMR), custom int8 SIMD kernels, no Python, no GPU.
 - [**ONNX Models**](https://github.com/onnx/models) — Collection of pre-trained, state-of-the-art ONNX models for vision, text, and audio.
 - [**Indra OCR**](https://github.com/datalab-to/indra) — 1M-parameter document OCR model from the makers of Marker, running on ONNX Runtime with no PyTorch or GPU; reads 80+ languages, handwriting and rotated scans at about 44 pages/s on 32 CPU cores. Apache-2.0 code, weights under a modified OpenRAIL-M.
+- [**Waraqa**](https://github.com/ieasybooks/waraqa) — Arabic OCR pipeline for scanned books on ONNX Runtime, with a 24 MB CPU line reader and a 14 MB INT8 option; converts PDFs to EPUB, DOCX, Markdown or searchable PDF without PyTorch or a GPU. Apache-2.0.
 
 -----
 
