@@ -147,6 +147,7 @@ Not sure where to start? The shortest path by goal:
 - [**Buzz**](https://github.com/chidiwilliams/buzz) — Offline desktop app that transcribes and translates audio with Whisper, fully on CPU.
 - [**Handy**](https://github.com/cjpais/Handy) — Free, open-source, fully offline speech-to-text app for dictation and transcription on local Whisper models.
 - [**Trit**](https://github.com/Hi9841/trit) — Self-contained Rust speech engine that runs Parakeet, Canary, Whisper, Moonshine, Qwen3-ASR and wav2vec 2.0 checkpoints for transcription plus Kokoro-82M or VITS voices for speech, with its own AVX-512/AVX2/NEON kernels instead of PyTorch or ONNX Runtime; CPU is the default device and the 178 MB Parakeet Redux model transcribes at roughly 170x realtime on a Ryzen 9. AGPL-3.0, commercial licence required.
+- [**tstt**](https://github.com/spelabs-ai/tstt) — Dependency-free C99 speech-to-text engine about 300 KB in size that runs NVIDIA Parakeet and Cohere Transcribe 2 checkpoints from memory-mapped int8 weights, selecting NEON, AVX2 or AVX-VNNI kernels at run time and compiling to WebAssembly; transcribes an hour of audio in ~25 s on one CPU core at a 138 MiB peak. MIT.
 
 ### 🔊 Text-to-Speech & Voice
 
