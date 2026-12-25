@@ -200,6 +200,7 @@ Not sure where to start? The shortest path by goal:
 - [**ONNX Models**](https://github.com/onnx/models) — Collection of pre-trained, state-of-the-art ONNX models for vision, text, and audio.
 - [**Indra OCR**](https://github.com/datalab-to/indra) — 1M-parameter document OCR model from the makers of Marker, running on ONNX Runtime with no PyTorch or GPU; reads 80+ languages, handwriting and rotated scans at about 44 pages/s on 32 CPU cores. Apache-2.0 code, weights under a modified OpenRAIL-M.
 - [**Waraqa**](https://github.com/ieasybooks/waraqa) — Arabic OCR pipeline for scanned books on ONNX Runtime, with a 24 MB CPU line reader and a 14 MB INT8 option; converts PDFs to EPUB, DOCX, Markdown or searchable PDF without PyTorch or a GPU. Apache-2.0.
+- [**Myna OCR**](https://github.com/BevinV/myna-ocr) — CPU-first document OCR pipeline built from small ONNX networks (under 1M parameters each) covering layout, tables, math to LaTeX, handwriting and 26 scripts, with HTML, Markdown, JSON and searchable-PDF output; 2.41 pages/s on a single-threaded worker on an Intel Core Ultra 7. Apache-2.0.
 
 -----
 
