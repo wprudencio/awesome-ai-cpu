@@ -329,6 +329,7 @@ Not sure where to start? The shortest path by goal:
 - [**whichllm**](https://github.com/Andyyyy64/whichllm) — Find the best local LLM that actually runs on your hardware. Auto-detects GPU, CPU, and RAM, then ranks models from HuggingFace by real-time benchmarks and quality scores. CPU-only mode supported — `pip install whichllm` and you're ready.
 - [**GraphMind**](https://github.com/aouicher/graphmind) — Local-first code intelligence for AI assistants. Turns your codebase into a knowledge graph your AI can query and remember, with 25 MCP tools, semantic embeddings (ONNX, no API key needed), and cross-project dependency tracking. Written in Rust, no cloud, no GPU required.
 - [**Starling**](https://github.com/starlinghq/starling) — Open models packaged as .NET 10 NuGet libraries — e5 and EmbeddingGemma 2 embeddings, GLiNER2 entity extraction and Qwen3.5-0.8B chat — running in-process on ONNX Runtime's CPU provider with no Python sidecar. Weights are pinned by commit and SHA-256, and the adapters drop into Microsoft.Extensions.AI. MIT OR Apache-2.0.
+- [**MartLLM MCP (local)**](https://github.com/AL-Global-Org/martllm-mcp-local) — Local MCP server that finds the cheapest model for a task and quotes the price before anything runs; needs no GPU because inference happens on the seller's machines.
 
 -----
 
