@@ -284,6 +284,7 @@ Not sure where to start? The shortest path by goal:
 - [**LlamaIndex**](https://github.com/run-llama/llama_index) — Data framework for connecting LLMs to external data sources (APIs, databases, documents).
 - [**Vane**](https://github.com/ItzCrazyKns/Vane) — AI-powered answering engine (formerly Perplexica). Run it fully local with Ollama + SearXNG — a small CPU model is enough for the summarizer.
 - [**pdfctx**](https://github.com/StanislavV01/pdfctx) — Python library and MCP server that turns PDFs, Word, PowerPoint and HTML into a section tree of paragraphs and tables with page and bounding-box provenance, needing no model or GPU at index time; structure-aware BM25 search finds the evidence page in about 50 ms and hands agents a compact context pack. MIT.
+- [**bocconcini**](https://github.com/MalgTruevero/bocconcini_crunch) — Python library that measures a small CPU model's real context window, RAM and speed, then sizes document chunks from that measurement so long documents fit without silently losing pieces, tested on phone hardware with no GPU.
 
 -----
 
