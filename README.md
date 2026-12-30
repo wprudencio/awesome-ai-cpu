@@ -313,6 +313,7 @@ Not sure where to start? The shortest path by goal:
 
 - [**LibreTranslate**](https://github.com/LibreTranslate/LibreTranslate) — Free and open-source machine translation API. Self-hosted, offline capable, runs on CPU via Argos models.
 - [**Argos Translate**](https://github.com/argosopentech/argos-translate) — Offline neural machine translation library — OpenNMT-based, runs entirely on CPU. Python library, GUI, and command line.
+- [**voxnexus-mt.cpp**](https://github.com/VoxNexusAI/voxnexus-mt.cpp) — On-device machine translation engine built on llama.cpp for the 0.6B VoxNexus-MT model, covering 33 languages and script variants. Runs fully on CPU with prebuilt Linux x86-64 and Android packages plus a small C library API.
 
 -----
 
