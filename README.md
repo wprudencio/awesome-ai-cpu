@@ -173,6 +173,7 @@ Not sure where to start? The shortest path by goal:
 - [**Chotu-TTS**](https://github.com/zhu-j-faceonlive/Chotu-TTS) — One-megabyte streaming English text-to-speech model shipped as a single 0.99 MB ONNX file (vocoder included) that runs about 100x faster than real time on one CPU core with ~5 ms first audio, no GPU or PyTorch, 8 blendable voices and Python plus browser WebAssembly runtimes. Apache-2.0.
 - [**Kanti TTS**](https://github.com/kantiai/kanti-tts) — English text-to-speech model and plain C99 engine in 254 KB, with no dynamic memory allocation and 24 kHz output. Runs fully offline on CPU, from desktops and browsers (WebAssembly) to an ESP32-C3 microcontroller. Apache-2.0.
 - [**ZONOS3-Mini**](https://github.com/Zyphra/ZONOS3-Mini) — Multilingual text-to-speech model from Zyphra with zero-shot voice cloning from a short clip or speaker embedding, streaming output, and emotion/style steering. Its native C++/GGML CLI and server run on CPU by default outside Apple Silicon (CUDA, Metal and Vulkan optional) with no Python at runtime, and an in-browser WebGPU build is included. MIT.
+- [**Pronunciada**](https://github.com/moglearn/pronunciada) — Pronunciation-assessment model that compares a recording with the sentence the speaker read and scores every sound, word and sentence in 35 languages. Its 31 MB core runs offline on CPU (median 36 ms per sentence on a laptop CPU, 73x realtime) and in the browser via WebAssembly, with Python, C++ and Node bindings and no GPU required. Apache-2.0 code; ZIPA weights CC BY 4.0.
 
 ### 🎵 Music & Audio
 
