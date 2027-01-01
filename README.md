@@ -14,7 +14,7 @@
 > A curated list of **open source AI projects** that run well on **CPU**, no GPU required.  
 > Perfect for makers, indie developers, and local AI experiments.
 
-**Last updated:** December 2026 — featuring projects from 2025–2026
+**Last updated:** January 2027 — featuring projects from 2025–2026
 
 -----
 
@@ -333,6 +333,7 @@ Not sure where to start? The shortest path by goal:
 - [**whichllm**](https://github.com/Andyyyy64/whichllm) — Find the best local LLM that actually runs on your hardware. Auto-detects GPU, CPU, and RAM, then ranks models from HuggingFace by real-time benchmarks and quality scores. CPU-only mode supported — `pip install whichllm` and you're ready.
 - [**GraphMind**](https://github.com/aouicher/graphmind) — Local-first code intelligence for AI assistants. Turns your codebase into a knowledge graph your AI can query and remember, with 25 MCP tools, semantic embeddings (ONNX, no API key needed), and cross-project dependency tracking. Written in Rust, no cloud, no GPU required.
 - [**Starling**](https://github.com/starlinghq/starling) — Open models packaged as .NET 10 NuGet libraries — e5 and EmbeddingGemma 2 embeddings, GLiNER2 entity extraction and Qwen3.5-0.8B chat — running in-process on ONNX Runtime's CPU provider with no Python sidecar. Weights are pinned by commit and SHA-256, and the adapters drop into Microsoft.Extensions.AI. MIT OR Apache-2.0.
+- [**picgrep**](https://github.com/sunmodza/picgrep) — Rust CLI and MCP server that searches local image folders by object counts, spatial layout, OCR text and CLIP similarity — ripgrep for pictures, built for terminals, CI and AI coding agents. Runs its ONNX vision models fully offline on CPU via bundled ONNX Runtime, with no Python or GPU required. MIT.
 
 -----
 
@@ -420,4 +421,4 @@ If you find this list helpful, please consider giving it a star on GitHub!
 
 -----
 
-**Made with ❤️ by the community** | **Last updated:** December 2026
+**Made with ❤️ by the community** | **Last updated:** January 2027
