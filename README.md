@@ -115,6 +115,8 @@ Not sure where to start? The shortest path by goal:
 
 -----
 
+- [**nana-core**](https://github.com/Broken-Steel-Scavs/nana-core) — OpenAI-compatible local LLM gateway with pluggable persona/memory MODs; includes a CPU-only mode that runs the same gateway on machines without a GPU.
+
 ## 🖼️ Image Generation and Editing
 
 - [**stable-diffusion.cpp**](https://github.com/leejet/stable-diffusion.cpp) — Pure C/C++ inference engine for Stable Diffusion, FLUX, Wan, Qwen Image, and more. Built on ggml (same as llama.cpp) — runs entirely on CPU with AVX/AVX2/AVX512 support. Supports SD1.x through SD3.5, FLUX, LoRA, ControlNet, video generation, and upscaling. A self-contained alternative to Python-based SD pipelines.
